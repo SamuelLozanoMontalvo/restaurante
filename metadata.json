@@ -1,0 +1,8 @@
+{
+  "name": "Francook. Cocina & Focaccería",
+  "description": "Menú interactivo y experiencia gastronómica artesanal de Francook Cocina en Cartagena: focaccias de masa madre, burratas frescas y ensaladas de autor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
